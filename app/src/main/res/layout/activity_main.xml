@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main_gradient"
+    android:orientation="vertical"
+
+    android:paddingTop="60dp"
+    android:paddingBottom="60dp"
+    android:paddingHorizontal="25dp"
+    android:clipChildren="false"> <RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="50dp"
+    android:layoutDirection="ltr"
+    android:clipChildren="false"> <ImageButton
+    android:id="@+id/btnConnect"
+    android:layout_width="50dp"
+    android:layout_height="50dp"
+    android:layout_alignParentEnd="true"
+    android:background="@drawable/btn_outline_waze"
+    app:backgroundTint="@null"
+    android:src="@android:drawable/stat_sys_data_bluetooth"
+    app:tint="#4DD0E1"
+    android:padding="10dp"
+    android:contentDescription="Connect" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerVertical="true">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SMART GATE"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.05" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="6dp">
+
+            <View
+                android:id="@+id/viewStatusDot"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/dot_red"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/lblStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DISCONNECTED"
+                android:textColor="#B0C4DE"
+                android:textSize="13sp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.1" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginHorizontal="60dp"
+        android:layout_marginBottom="40dp"
+
+        android:background="@drawable/btn_matte_red"
+        app:backgroundTint="@null"
+
+        android:text="EMERGENCY STOP"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.08"
+        android:elevation="8dp" />
+
+    <Button
+        android:id="@+id/btnOpen"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginHorizontal="60dp"
+        android:layout_marginBottom="20dp"
+
+        android:background="@drawable/btn_matte_blue"
+        app:backgroundTint="@null"
+
+        android:text="OPEN"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.15"
+        android:elevation="6dp" />
+
+    <Button
+        android:id="@+id/btnClose"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginHorizontal="60dp"
+        android:layout_marginBottom="60dp"
+
+        android:background="@drawable/btn_matte_green"
+        app:backgroundTint="@null"
+
+        android:text="CLOSE"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.15"
+        android:elevation="6dp" />
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:paddingHorizontal="40dp"
+        android:layout_gravity="center_horizontal"
+
+        android:background="@drawable/btn_outline_waze"
+        app:backgroundTint="@null"
+
+        android:text="Reset System"
+        android:textAllCaps="false"
+        android:textColor="#4DD0E1"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="14sp"
+        android:letterSpacing="0.05" />
+
+</LinearLayout>
